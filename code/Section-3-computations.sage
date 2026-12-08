@@ -159,8 +159,7 @@ def Finish_extend(vec):
 
 #####################################################################################
 
-# Make a choice for 5 <= k <= 11 and 1 <= i <= k-1, then run the code.
-# For k >= 6 we restrict to i <= (k-1)/2 by symmetry.
+# Make a choice for 5 <= k <= 11 and i >= 1. We may restrict to i <= (k-1)/2 by symmetry.
 k = 7
 i = 3
 
