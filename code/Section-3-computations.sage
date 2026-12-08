@@ -122,7 +122,7 @@ def Extend_vec(vec,j):
             if cflag == 1:
 				veccopy = vec.copy()
 				veccopy.append(c)
-                vecstoreturn.append(veccopy)
+				vecstoreturn.append(veccopy)
         return vecstoreturn
 
 
