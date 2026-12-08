@@ -108,21 +108,21 @@ def Extend_vec(vec,j):
         vecstoreturn.append(vec)
         return vecstoreturn
     else:
-	# Otherwise, go through all the possible choices
-	# for a_j and see which ones satisfy the gcd conditions.
+    # Otherwise, go through all the possible choices
+    # for a_j and see which ones satisfy the gcd conditions.
         for c in A:
             cflag = 1
             for t in range(j):
                 if t != i:
                     cflag *= checkgcd(vec[t],c,j-t)
             
-	    # If the candidate a_j value passed all the
-	    # gcd checks, add [vec,c] to the list of possible
-	    # extensions of vec.
+        # If the candidate a_j value passed all the
+        # gcd checks, add [vec,c] to the list of possible
+        # extensions of vec.
             if cflag == 1:
-				veccopy = vec.copy()
-				veccopy.append(c)
-				vecstoreturn.append(veccopy)
+                veccopy = vec.copy()
+                veccopy.append(c)
+                vecstoreturn.append(veccopy)
         return vecstoreturn
 
 
