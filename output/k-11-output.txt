@@ -9,202 +9,202 @@
 We're working with k=11 and i=1
 -----
 Building first two coefficients
-Time elapsed: 0.0009350776672363281
+Time elapsed: 0.00043845176696777344
 Working on extending to j=2
 Number of w's so far: 81
-Time elapsed: 0.0012531280517578125
+Time elapsed: 0.0011515617370605469
 Working on extending to j=3
 Number of w's so far: 1000
-Time elapsed: 0.010096311569213867
+Time elapsed: 0.00869131088256836
 Working on extending to j=4
 Number of w's so far: 4900
-Time elapsed: 0.17169547080993652
+Time elapsed: 0.16988706588745117
 Working on extending to j=5
 Number of w's so far: 23328
-Time elapsed: 1.2934658527374268
+Time elapsed: 1.2964141368865967
 Working on extending to j=6
 Number of w's so far: 75922
-Time elapsed: 8.202800035476685
+Time elapsed: 8.266603708267212
 Working on extending to j=7
 Number of w's so far: 380016
-Time elapsed: 35.94691514968872
+Time elapsed: 36.510984659194946
 Working on extending to j=8
 Number of w's so far: 989604
-Time elapsed: 200.54860639572144
+Time elapsed: 202.5294907093048
 Working on extending to j=9
 Number of w's so far: 4042480
-Time elapsed: 698.7094302177429
+Time elapsed: 705.8005740642548
 Extending to last coefficient
 Number of w's so far: 12271350
-Time elapsed: 3021.053141117096
+Time elapsed: 3037.909178495407
 Number of coefficient vectors to consider: 439040
 Trying to eliminate with rank zero curves
-Time elapsed: 3398.194212436676
+Time elapsed: 3424.203096151352
 This vector does not pass the rank zero check:
 [1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1]
 Finished!
-Total time elapsed: 3443.2901577949524
+Total time elapsed: 3469.772550344467
 
 
 # Output of code for k=11, i=2
 We're working with k=11 and i=2
 -----
 Building first two coefficients
-Time elapsed: 0.0014216899871826172
+Time elapsed: 0.0011403560638427734
 Working on extending to j=2
 Number of w's so far: 625
-Time elapsed: 0.0031919479370117188
+Time elapsed: 0.0028679370880126953
 Working on extending to j=3
 Number of w's so far: 625
-Time elapsed: 0.004170656204223633
+Time elapsed: 0.0032007694244384766
 Working on extending to j=4
 Number of w's so far: 4900
-Time elapsed: 0.10605573654174805
+Time elapsed: 0.10938048362731934
 Working on extending to j=5
 Number of w's so far: 19440
-Time elapsed: 1.2183403968811035
+Time elapsed: 1.2513103485107422
 Working on extending to j=6
 Number of w's so far: 78540
-Time elapsed: 6.987451553344727
+Time elapsed: 7.170451402664185
 Working on extending to j=7
 Number of w's so far: 308009
-Time elapsed: 35.858694314956665
+Time elapsed: 36.357505798339844
 Working on extending to j=8
 Number of w's so far: 1193346
-Time elapsed: 169.62153482437134
+Time elapsed: 172.40779399871826
 Working on extending to j=9
 Number of w's so far: 3218436
-Time elapsed: 770.4408183097839
+Time elapsed: 783.2783989906311
 Extending to last coefficient
 Number of w's so far: 12634050
-Time elapsed: 2615.881054878235
+Time elapsed: 2662.7054731845856
 Number of coefficient vectors to consider: 351722
 Trying to eliminate with rank zero curves
-Time elapsed: 2999.6427302360535
+Time elapsed: 3050.8245306015015
 This vector does not pass the rank zero check:
 [1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1]
 Finished!
-Total time elapsed: 3033.437482357025
+Total time elapsed: 3084.6278586387634
 
 
 # Output of code for k=11, i=3
 We're working with k=11 and i=3
 -----
 Building first two coefficients
-Time elapsed: 0.0011250972747802734
+Time elapsed: 0.0015022754669189453
 Working on extending to j=2
 Number of w's so far: 625
-Time elapsed: 0.0028634071350097656
+Time elapsed: 0.0031919479370117188
 Working on extending to j=3
 Number of w's so far: 3430
-Time elapsed: 0.1038813591003418
+Time elapsed: 0.10480928421020508
 Working on extending to j=4
 Number of w's so far: 3430
-Time elapsed: 0.10558295249938965
+Time elapsed: 0.10583353042602539
 Working on extending to j=5
 Number of w's so far: 23328
-Time elapsed: 0.8951718807220459
+Time elapsed: 0.9076850414276123
 Working on extending to j=6
 Number of w's so far: 78540
-Time elapsed: 7.88825249671936
+Time elapsed: 8.009632349014282
 Working on extending to j=7
 Number of w's so far: 347776
-Time elapsed: 36.79777455329895
+Time elapsed: 37.02088212966919
 Working on extending to j=8
 Number of w's so far: 1130976
-Time elapsed: 187.61836552619934
+Time elapsed: 190.45050168037415
 Working on extending to j=9
 Number of w's so far: 4648852
-Time elapsed: 757.520432472229
+Time elapsed: 769.3003323078156
 Extending to last coefficient
 Number of w's so far: 10884720
-Time elapsed: 3431.6979892253876
+Time elapsed: 3478.2686772346497
 Number of coefficient vectors to consider: 445312
 Trying to eliminate with rank zero curves
-Time elapsed: 3762.69104552269
+Time elapsed: 3820.5328669548035
 This vector does not pass the rank zero check:
 [1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1]
 Finished!
-Total time elapsed: 3805.09592962265
+Total time elapsed: 3863.9286773204803
 
 
 # Output of code for k=11, i=4
 We're working with k=11 and i=4
 -----
 Building first two coefficients
-Time elapsed: 0.0008778572082519531
+Time elapsed: 0.012733936309814453
 Working on extending to j=2
 Number of w's so far: 625
-Time elapsed: 0.0026488304138183594
+Time elapsed: 0.014393329620361328
 Working on extending to j=3
 Number of w's so far: 3430
-Time elapsed: 0.10581374168395996
+Time elapsed: 0.11523175239562988
 Working on extending to j=4
 Number of w's so far: 14580
-Time elapsed: 0.8823800086975098
+Time elapsed: 0.8920683860778809
 Working on extending to j=5
 Number of w's so far: 14580
-Time elapsed: 0.887087345123291
+Time elapsed: 0.8966686725616455
 Working on extending to j=6
 Number of w's so far: 75922
-Time elapsed: 5.40054726600647
+Time elapsed: 5.378572225570679
 Working on extending to j=7
 Number of w's so far: 308009
-Time elapsed: 33.60511898994446
+Time elapsed: 33.35159993171692
 Working on extending to j=8
 Number of w's so far: 1130976
-Time elapsed: 168.50882411003113
+Time elapsed: 168.64750623703003
 Working on extending to j=9
 Number of w's so far: 3405702
-Time elapsed: 741.9132561683655
+Time elapsed: 741.8181426525116
 Extending to last coefficient
 Number of w's so far: 13743912
-Time elapsed: 2727.296875476837
+Time elapsed: 2720.2673938274384
 Number of coefficient vectors to consider: 391104
 Trying to eliminate with rank zero curves
-Time elapsed: 3149.9659326076508
+Time elapsed: 3150.60723733902
 This vector does not pass the rank zero check:
 [1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1]
 Finished!
-Total time elapsed: 3187.0066821575165
+Total time elapsed: 3187.7868134975433
 
 
 # Output of code for k=11, i=5
 We're working with k=11 and i=5
 -----
 Building first two coefficients
-Time elapsed: 0.012442827224731445
+Time elapsed: 0.0012693405151367188
 Working on extending to j=2
 Number of w's so far: 625
-Time elapsed: 0.014214754104614258
+Time elapsed: 0.003504037857055664
 Working on extending to j=3
 Number of w's so far: 3430
-Time elapsed: 0.1129603385925293
+Time elapsed: 0.10220885276794434
 Working on extending to j=4
 Number of w's so far: 14580
-Time elapsed: 0.8752987384796143
+Time elapsed: 0.881819486618042
 Working on extending to j=5
 Number of w's so far: 59653
-Time elapsed: 5.2402215003967285
+Time elapsed: 5.19182014465332
 Working on extending to j=6
 Number of w's so far: 59653
-Time elapsed: 5.257310628890991
+Time elapsed: 5.208139896392822
 Working on extending to j=7
 Number of w's so far: 380016
-Time elapsed: 27.46605920791626
+Time elapsed: 27.417190313339233
 Working on extending to j=8
 Number of w's so far: 1193346
-Time elapsed: 193.47204184532166
+Time elapsed: 193.52032041549683
 Working on extending to j=9
 Number of w's so far: 4648852
-Time elapsed: 798.8154563903809
+Time elapsed: 799.76806640625
 Extending to last coefficient
 Number of w's so far: 13743912
-Time elapsed: 3472.4238574504852
+Time elapsed: 3466.3438024520874
 Number of coefficient vectors to consider: 512820
 Trying to eliminate with rank zero curves
-Time elapsed: 3895.537410259247
+Time elapsed: 3894.111634492874
 This vector does not pass the rank zero check:
 [1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1]
 Finished!
-Total time elapsed: 3943.8680007457733
+Total time elapsed: 3943.1178200244904
