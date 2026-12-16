@@ -10,93 +10,95 @@
 We're working with k=8 and i=1
 -----
 Building first two coefficients
-Time elapsed: 0.0010628700256347656
+Time elapsed: 0.001117706298828125
 Working on extending to j=2
 Number of w's so far: 81
-Time elapsed: 0.001491546630859375
+Time elapsed: 0.0015604496002197266
 Working on extending to j=3
 Number of w's so far: 1000
-Time elapsed: 0.009411334991455078
+Time elapsed: 0.009548664093017578
 Working on extending to j=4
 Number of w's so far: 4900
-Time elapsed: 0.17393207550048828
+Time elapsed: 0.1745142936706543
 Working on extending to j=5
 Number of w's so far: 23328
-Time elapsed: 1.2865283489227295
+Time elapsed: 1.3080666065216064
 Working on extending to j=6
 Number of w's so far: 75922
-Time elapsed: 8.251109600067139
+Time elapsed: 8.293100595474243
 Extending to last coefficient
 Number of w's so far: 380016
-Time elapsed: 36.566619873046875
+Time elapsed: 36.4057879447937
 Number of coefficient vectors to consider: 4680
 Trying to eliminate with rank zero curves
-Time elapsed: 47.19680428504944
+Time elapsed: 46.995054483413696
 This vector does not pass the rank zero check:
 [1, 0, 1, 1, 1, 1, 1, 1]
 Finished!
-Total time elapsed: 47.545313596725464
+Total time elapsed: 47.34646463394165
+
 
 
 # Output of code for k=8, i=2
 We're working with k=8 and i=2
 -----
 Building first two coefficients
-Time elapsed: 0.0007259845733642578
+Time elapsed: 0.0003323554992675781
 Working on extending to j=2
 Number of w's so far: 625
-Time elapsed: 0.0025429725646972656
+Time elapsed: 0.0019485950469970703
 Working on extending to j=3
 Number of w's so far: 625
-Time elapsed: 0.010458707809448242
+Time elapsed: 0.027961254119873047
 Working on extending to j=4
 Number of w's so far: 4900
-Time elapsed: 0.11248111724853516
+Time elapsed: 0.1324293613433838
 Working on extending to j=5
 Number of w's so far: 19440
-Time elapsed: 1.2487480640411377
+Time elapsed: 1.2683725357055664
 Working on extending to j=6
 Number of w's so far: 78540
-Time elapsed: 7.079023361206055
+Time elapsed: 7.05985164642334
 Extending to last coefficient
 Number of w's so far: 308009
-Time elapsed: 36.25306725502014
+Time elapsed: 36.00912523269653
 Number of coefficient vectors to consider: 5850
 Trying to eliminate with rank zero curves
-Time elapsed: 44.86508893966675
+Time elapsed: 44.56929421424866
 This vector does not pass the rank zero check:
 [1, 1, 0, 1, 1, 1, 1, 1]
 Finished!
-Total time elapsed: 45.28812885284424
+Total time elapsed: 44.99302577972412
+
 
 
 # Output of code for k=8, i=3
 We're working with k=8 and i=3
 -----
 Building first two coefficients
-Time elapsed: 0.00026416778564453125
+Time elapsed: 0.0005152225494384766
 Working on extending to j=2
 Number of w's so far: 625
-Time elapsed: 0.0021314620971679688
+Time elapsed: 0.0023505687713623047
 Working on extending to j=3
 Number of w's so far: 3430
-Time elapsed: 0.11578559875488281
+Time elapsed: 0.12164783477783203
 Working on extending to j=4
 Number of w's so far: 3430
-Time elapsed: 0.11665844917297363
+Time elapsed: 0.12286257743835449
 Working on extending to j=5
 Number of w's so far: 23328
-Time elapsed: 0.9468994140625
+Time elapsed: 0.9435181617736816
 Working on extending to j=6
 Number of w's so far: 78540
-Time elapsed: 7.9574875831604
+Time elapsed: 7.991685628890991
 Extending to last coefficient
 Number of w's so far: 347776
-Time elapsed: 37.30404496192932
+Time elapsed: 36.95197153091431
 Number of coefficient vectors to consider: 6552
 Trying to eliminate with rank zero curves
-Time elapsed: 47.22320604324341
+Time elapsed: 46.581013917922974
 This vector does not pass the rank zero check:
 [1, 1, 1, 0, 1, 1, 1, 1]
 Finished!
-Total time elapsed: 47.69081449508667
+Total time elapsed: 47.03310585021973
