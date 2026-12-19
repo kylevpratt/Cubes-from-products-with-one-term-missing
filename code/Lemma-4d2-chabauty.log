@@ -1,0 +1,144 @@
+> 
+> 
+> /*
+> We set the seed for reproducibility
+> */
+> SetSeed(0);
+> 
+> 
+> /*
+> Define the number field K over which we work
+> */
+> _<a> := PolynomialRing(Rationals());
+> K<a> := NumberField(a^3-5);
+> OK := IntegerRing(K);
+> 
+> 
+> /*
+> Define the constants C, D, rho, and sigma in K,
+> and define the elliptic curve E with
+> which we work
+> */
+> C := 20*a^2-50*a+22;
+> D := -41*a^2+59*a+19;
+> rho := -17*a^2+25*a+17;
+> sigma := a^2-3*a-23;
+> 
+> E<X,Y,Z> := EllipticCurve([0,0,rho,0,sigma]);
+> 
+> 
+> /*
+> Set up the map phi from E to the projective line.
+> We are interested in points of E(K) whose
+> images under phi lie in P^1(Q).
+> */
+> P1 := ProjectiveSpace(Rationals(),1);
+> phi := map< E->P1 | [Y-C*Z,a*(Y-C*Z)+D*Z] >;
+> 
+> 
+> /*
+> Calculate the Mordell-Weil group of E.
+> This takes several minutes.
+> */
+> time G,m,flag1,flag2 := MordellWeilGroup(E);
+Time: 170.313
+> 
+> G; flag1; flag2;
+Abelian Group isomorphic to Z + Z
+Defined on 2 generators (free)
+true
+true
+> 
+> 
+> /*
+> The two flags certify the rank and that we
+> have found generators for the full Mordell-Weil group.
+> */
+> assert flag1;
+> assert flag2;
+> 
+> 
+> /*
+> Check that the Mordell-Weil group is free
+> abelian of rank two
+> */
+> assert AbelianInvariants(G) eq [0,0];
+> 
+> 
+> /*
+> Express the Mordell-Weil group map with
+> codomain E for the Chabauty computation
+> */
+> GtoEK := map< G -> E | v :-> m(v) >;
+> 
+> 
+> /*
+> Apply Chabauty and the Mordell-Weil sieve
+> */
+> V,R := Chabauty(GtoEK,phi);
+> 
+> V; R;
+{
+    -G.1
+}
+79720200
+> 
+> 
+> /*
+> In our computation we obtain
+> 
+> V = {-G.1}
+> R = 79720200
+> 
+> Since we have provably determined the full
+> Mordell-Weil group, V represents all points
+> in E(K) with Q-rational image under phi.
+> */
+> 
+> 
+> /*
+> Check that the only point in E(K) with
+> Q-rational image under phi is P0
+> */
+> P0 := E![3*a^2-a-7,11*a^2-27*a+9,1];
+> 
+> assert {GtoEK(v) : v in V} eq {P0};
+> 
+> 
+> /*
+> Check that phi(P0) = (1:2)
+> */
+> s := P0[2]-C*P0[3];
+> t := a*s+D*P0[3];
+> 
+> assert s ne 0;
+> assert t eq 2*s;
+> 
+> 
+> /*
+> Finally, verify that the model E is integral
+> and globally minimal.
+> 
+> For global minimality, we compare the discriminant
+> ideal of E with that of a global minimal model
+> computed by Magma.
+> */
+> assert IsIntegralModel(E);
+> 
+> Emin := MinimalModel(E);
+> 
+> assert ideal< OK | Discriminant(E) > eq
+assert>        ideal< OK | Discriminant(Emin) >;
+> 
+> 
+> /*
+> Confirm successful completion
+> */
+> print "All assertions passed.";
+All assertions passed.
+> 
+> 
+> /*
+> Close the log file
+> */
+> UnsetLogFile();
